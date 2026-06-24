@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+    <meta name="description" content="StyleMark Properties LLC is a trusted family-owned construction company with over 19 years of experience delivering quality craftsmanship, remodeling, renovation, roofing, and property improvement services in Maryland.">
+   
+    <title>Kitchen Remodeling & Design | StyleMark Properties LLC</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+        :root {
+            --primary: #2D2D2D;     /* Dark Charcoal */
+            --accent: #FF6B35;      /* Modern Action Orange */
+            --bg-dark: #111111;
+            --footer-dark: #1a1a1a;
+            --text-main: #444444;
+            --text-light: #ded1d1;
+            --white: #ffffff;
+            --transition: all 0.3s ease;
+        }
+
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+        }
+        
+        html, body { 
+            width: 100%; 
+            max-width: 100%; 
+            overflow-x: hidden; 
+            font-family: 'Inter', sans-serif; 
+            color: var(--text-main); 
+            background: var(--white);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container { 
+            width: 90%; 
+            max-width: 1200px; 
+            margin: 0 auto; 
+        }
+
+        /* TOPBAR */
+        .topbar { 
+            background: var(--primary); 
+            padding: 10px 0; 
+            font-size: 13px; 
+            border-bottom: 1px solid #444; 
+        }
+        .topbar-flex { 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .topbar a { 
+            color: #ccc; 
+            text-decoration: none; 
+            display: inline-flex;
+            align-items: center;
+            transition: var(--transition); 
+        }
+        .topbar a:hover { 
+            color: var(--accent); 
+        }
+        .topbar i { 
+            margin-right: 8px; 
+            color: var(--accent); 
+        }
+        .topbar .social-links {
+            display: flex;
+            gap: 15px;
+        }
+
+        /* STICKY NAVBAR SETUP */
+        .navbar { 
+            background: var(--bg-dark); 
+            position: -webkit-sticky; /* Support for older Safari */
+            position: sticky; 
+            top: 0; 
+            z-index: 1000; 
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+            padding: 15px 0;
+            transition: var(--transition);
+        }
+        .nav-flex { 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+        }
+        .logo { 
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+        }
+        .logo img { 
+            height: 70px; 
+            width: auto; 
+            display: block; 
+            transition: var(--transition);
+        }
+        
+        .nav-menu { 
+            list-style: none; 
+            display: flex; 
+            align-items: center; 
+        }
+        .nav-menu li { 
+            margin-left: 25px; 
+            position: relative; 
+        }
+        .nav-menu a { 
+            text-decoration: none; 
+            color: var(--white); 
+            font-weight: 600; 
+            font-size: 15px; 
+            padding: 8px 0;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: var(--transition); 
+        }
+        .nav-menu a:hover { 
+            color: var(--accent); 
+        }
+
+        /* Dropdown Desktop */
+        .dropdown-content { 
+            position: absolute; 
+            top: 100%; 
+            left: 0;
+            background: var(--bg-dark); 
+            min-width: 220px; 
+            display: none; 
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2); 
+            padding: 10px 0; 
+            border-top: 3px solid var(--accent); 
+            list-style: none;
+        }
+        .dropdown:hover .dropdown-content { 
+            display: block; 
+        }
+        .dropdown-content li { 
+            margin: 0; 
+        }
+        .dropdown-content a { 
+            padding: 10px 20px; 
+            display: block; 
+            font-weight: 500; 
+            font-size: 14px;
+        }
+        .dropdown-content a:hover {
+            background: rgba(255,255,255,0.05);
+            padding-left: 25px;
+        }
+
+        .btn-cta { 
+            background: var(--accent); 
+            color: var(--white) !important; 
+            padding: 12px 24px !important; 
+            border-radius: 4px; 
+            transition: var(--transition);
+        }
+        .btn-cta:hover {
+            background: #e0531f;
+            transform: translateY(-1px);
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: 0;
+            font-size: 24px;
+            color: var(--white);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        /* MAIN FOOTER */
+        .main-footer {
+            background: var(--footer-dark); 
+            color: var(--white);
+            padding: 80px 0 0;
+            margin-top: 50px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1.5fr; 
+            gap: 40px;
+        }
+        .footer-logo {
+            height: 50px;
+            width: auto;
+            margin-bottom: 20px;
+            filter: brightness(0) invert(1); 
+        }
+        .brand-desc {
+            color: #f5f3f3;
+            line-height: 1.6;
+            margin-bottom: 25px;
+            font-size: 0.95rem;
+        }
+        .footer-brand .social-links { 
+            display: flex; 
+            gap: 12px; 
+        }
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.05);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 6px;
+            color: white;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        .social-icon:hover {
+            background: var(--accent);
+            transform: translateY(-3px);
+        }
+
+        .footer-nav h4, .footer-contact h4 {
+            font-size: 1.05rem;
+            font-weight: 700;
+            margin-bottom: 25px;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .footer-nav ul { 
+            list-style: none; 
+        }
+        .footer-nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            display: block;
+            margin-bottom: 12px;
+            transition: var(--transition);
+            font-size: 0.95rem;
+        }
+        .footer-nav a:hover { 
+            color: var(--accent); 
+            padding-left: 5px; 
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 18px;
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+        .contact-item i { 
+            color: var(--accent); 
+            margin-top: 4px; 
+            width: 16px;
+            text-align: center;
+        }
+        .contact-item a { 
+            color: var(--text-light); 
+            text-decoration: none; 
+            transition: var(--transition); 
+        }
+        .contact-item a:hover { 
+            color: white; 
+        }
+
+        /* FOOTER BOTTOM */
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            margin-top: 60px;
+            padding: 30px 0;
+        }
+        .bottom-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            color: #fbe2e2;
+            font-size: 0.85rem;
+        }
+        .qc-link {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+        .qc-link:hover { 
+            color: var(--white); 
+            text-decoration: underline; 
+        }
+
+        /* RESPONSIVE DESIGN BREAKPOINTS */
+        @media (max-width: 1024px) {
+            .footer-grid { 
+                grid-template-columns: 1fr 1fr; 
+                gap: 40px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .topbar {
+                display: none; 
+            }
+            .logo img {
+                height: 55px;
+            }
+            .mobile-menu-toggle {
+                display: block;
+            }
+            
+            /* Mobile Navigation Menu Drawer - Positioned perfectly inside sticky bar */
+            .nav-menu {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--bg-dark);
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 10px 5%;
+                width: 100%;
+                max-height: 0;
+                overflow: hidden;
+                opacity: 0;
+                transition: max-height 0.4s ease, opacity 0.3s ease;
+                box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+                border-top: 1px solid rgba(255,255,255,0.05);
+            }
+            .nav-menu.active {
+                max-height: 80vh; /* Keeps it scalable on small display heights */
+                opacity: 1;
+                overflow-y: auto;
+            }
+            .nav-menu li {
+                margin: 0;
+                width: 100%;
+                border-bottom: 1px solid rgba(255,255,255,0.05);
+            }
+            .nav-menu li:last-child {
+                border-bottom: none;
+                margin: 15px 0;
+            }
+            .nav-menu a {
+                padding: 14px 10px;
+                width: 100%;
+                justify-content: space-between;
+            }
+            
+            /* Mobile Dropdown Styling */
+            .dropdown-content {
+                position: static;
+                display: none;
+                background: rgba(0,0,0,0.2);
+                box-shadow: none;
+                border-top: none;
+                padding: 0;
+                width: 100%;
+            }
+            .dropdown.open .dropdown-content {
+                display: block;
+            }
+            .dropdown-content a {
+                padding: 12px 25px;
+            }
+            .btn-cta {
+                text-align: center;
+                justify-content: center !important;
+            }
+
+            /* Mobile Footer Formatting */
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 35px;
+                text-align: center;
+            }
+            .footer-brand, .footer-nav, .footer-contact {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+            .contact-item {
+                flex-direction: column;
+                align-items: center;
+                gap: 6px;
+            }
+            .bottom-flex {
+                flex-direction: column;
+                text-align: center;
+                gap: 10px;
+            }
+        }
+ 
+/* --- COMPONENT STYLING VARIABLE TOKENS --- */
+:root {
+    --primary: #2d2d2d;
+    --accent: #ff6b35;
+    --white: #ffffff;
+    --bg-light: #fcfcfc;
+    --text-main: #666666;
+}
+
+/* --- STRUCTURE GLOBAL ASSIGNMENTS --- */
+.service-page {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--primary);
+    overflow-x: hidden;
+}
+
+.service-page .container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    box-sizing: border-box;
+}
+
+/* --- HERO CORE COMPONENT --- */
+.service-hero {
+    background: linear-gradient(rgba(45, 45, 45, 0.7), rgba(45, 45, 45, 0.7)),
+                url("https://static.wixstatic.com/media/17a7a0_85fda4491e634bb99467f644c97cbfde~mv2.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+    min-height: 700px;
+    display: flex;
+    align-items: center;
+    color: var(--white);
+    text-align: center;
+}
+
+.hero-text {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-text h1 {
+    font-size: clamp(2.2rem, 5.5vw, 4.2rem);
+    line-height: 1.15;
+    margin: 20px 0;
+    font-weight: 800;
+}
+
+.hero-text h1 span {
+    color: var(--accent);
+}
+
+.hero-text p {
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    line-height: 1.6;
+    max-width: 650px;
+    margin: 0 auto 30px;
+    opacity: 0.95;
+}
+
+.badge {
+    background: var(--accent);
+    color: var(--white);
+    padding: 6px 16px;
+    border-radius: 4px;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    display: inline-block;
+}
+
+.cta-btn {
+    display: inline-block;
+    padding: 16px 36px;
+    background: var(--accent);
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 50px;
+    transition: transform 0.3s cubic-bezier(0.165, 0.84, 0.44, 1), background-color 0.3s ease;
+    box-shadow: 0 10px 20px rgba(255, 107, 53, 0.2);
+}
+
+.cta-btn:hover {
+    background: var(--primary);
+    transform: translateY(-3px);
+}
+
+/* --- DETAILS SECTION SPLIT --- */
+.details-section {
+    padding: clamp(60px, 8vw, 100px) 0;
+    background: var(--white);
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: clamp(30px, 5vw, 60px);
+    align-items: center;
+}
+
+.section-title {
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    line-height: 1.2;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.section-title span {
+    color: var(--accent);
+}
+
+.section-desc {
+    font-size: 1.05rem;
+    line-height: 1.75;
+    margin-bottom: 35px;
+    color: var(--text-main);
+}
+
+/* --- SERVICE FEATURES ZONE --- */
+.service-features {
+    display: grid;
+    gap: 24px;
+}
+
+.feature {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.feature i {
+    font-size: 1.4rem;
+    color: var(--accent);
+    background: rgba(255, 107, 53, 0.1);
+    padding: 18px;
+    border-radius: 12px;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.feature-text h4 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin: 0 0 4px 0;
+    color: var(--primary);
+}
+
+.feature-text p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: var(--text-main);
+    margin: 0;
+}
+
+.details-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.07);
+    display: block;
+    object-fit: cover;
+}
+
+/* --- PORTFOLIO SYSTEM GRID --- */
+.kitchen-gallery {
+    padding: clamp(60px, 8vw, 100px) 0;
+    background: var(--bg-light);
+}
+
+.gallery-header {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 50px;
+}
+
+.sub-badge {
+    color: var(--accent);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 14px;
+    cursor: pointer;
+    height: 280px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    background: #eaeaea;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+    display: block;
+}
+
+.gallery-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 107, 53, 0.9);
+    backdrop-filter: blur(2px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.gallery-overlay span {
+    color: var(--white);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.85rem;
+    border: 1px solid var(--white);
+    padding: 8px 18px;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.06);
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+/* --- RESPONSIVE MODAL COMPONENT --- */
+.gallery-modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.95);
+    backdrop-filter: blur(8px);
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 24px;
+    box-sizing: border-box;
+}
+
+.modal-content {
+    max-width: 90%;
+    max-height: 80vh;
+    border-radius: 8px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+    animation: zoomIn 0.25s cubic-bezier(0.165, 0.84, 0.44, 1);
+    object-fit: contain;
+}
+
+@keyframes zoomIn {
+    from { transform: scale(0.92); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+.close-modal {
+    position: absolute;
+    top: 24px;
+    right: 32px;
+    color: var(--white);
+    font-size: 45px;
+    font-weight: 300;
+    cursor: pointer;
+    transition: color 0.2s ease;
+    line-height: 1;
+}
+
+.close-modal:hover {
+    color: var(--accent);
+}
+
+#caption {
+    color: var(--white);
+    margin-top: 16px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+
+/* --- BREAKPOINT RENDERING LOGIC --- */
+@media (max-width: 992px) {
+    .grid-2 {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .details-image {
+        max-width: 650px;
+        margin: 0 auto;
+        width: 100%;
+        order: -1; /* Ensures image stacks nicely above content text block on tablets */
+    }
+}
+
+@media (max-width: 576px) {
+    .service-hero {
+        height: 60vh;
+        min-height: 460px;
+    }
+    
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .gallery-item {
+        height: 240px;
+    }
+    
+    .close-modal {
+        top: 15px;
+        right: 20px;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+        <div class="container topbar-flex">
+            <div class="contact-info">
+                <a href="tel:4103294776">
+                    <i class="fas fa-phone-alt"></i> 410-329-4776
+                </a>
+                <a href="mailto:stylemarkpropertiesllc@gmail.com">
+                    <i class="fas fa-envelope"></i> stylemarkpropertiesllc@gmail.com
+                </a>
+            </div>
+            <div class="social-links">
+                <a href="https://www.facebook.com/Stylemarkllc" target="_blank" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://wa.me/14103294776" target="_blank" aria-label="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+        <div class="container nav-flex">
+            <a href="/" class="logo">
+                <img src="https://static.wixstatic.com/media/17a7a0_581602c1b08f42b9bacecb5becc1af44~mv2.png" alt="StyleMark Properties LLC Logo">
+            </a>
+
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-menu">
+                <li><a href="https://www.stylemarkllc.com">Home</a></li>
+                <li><a href="https://www.stylemarkllc.com/about">About</a></li>
+
+                <li class="dropdown">
+                    <a href="#">
+                        Services <i class="fas fa-chevron-down" style="font-size: 11px;"></i>
+                    </a>
+                    <ul class="dropdown-content">
+                        <li><a href="https://www.stylemarkllc.com/bathroom-remodeling">Bathroom Remodeling</a></li>
+                        <li><a href="https://www.stylemarkllc.com/kitchen-remodeling">Kitchen Remodeling</a></li>
+                        <li><a href="https://www.stylemarkllc.com/roofing">Roofing</a></li>
+                        <li><a href="https://www.stylemarkllc.com/deck-construction">Deck Construction</a></li>
+                        <li><a href="https://www.stylemarkllc.com/full-renovation">Full Renovation</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="https://www.stylemarkllc.com/area-we-serve">Areas We Serve</a></li>
+                <li>
+                    <a href="https://www.stylemarkllc.com/contact" class="btn-cta">Get A Quote</a>
+                </li>
+            </ul>
+        </div>
+</nav>
+
+<!-- PAGE CONTENT -->
+<main class="service-page">
+    <section class="service-hero">
+        <div class="container">
+            <div class="hero-text">
+                <span class="badge">Culinary Excellence</span>
+                <h1>The Heart of Your <span>Home</span>, Redefined</h1>
+                <p>From custom cabinetry to gourmet chef's kitchens, StyleMark Properties LLC delivers "By the Book" remodeling across Maryland.</p>
+                <a href="https://www.stylemarkllc.com/contact" class="cta-btn">Start Your Kitchen Project</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="details-section">
+        <div class="container grid-2">
+            <div class="details-image">
+                <img src="https://static.wixstatic.com/media/17a7a0_85fda4491e634bb99467f644c97cbfde~mv2.jpg" alt="Luxury Kitchen Renovation by StyleMark Properties">
+            </div>
+           
+            <div class="details-content">
+                <h2 class="section-title">Luxury <span>Craftsmanship</span> For Every Meal</h2>
+                <p class="section-desc">A kitchen is more than a place to cook—it's the social hub of your home. We combine high-end aesthetics with ergonomic engineering to create functional masterpieces.</p>
+               
+                <div class="service-features">
+                    <div class="feature">
+                        <i class="fas fa-utensils"></i>
+                        <div class="feature-text">
+                            <h4>Custom Cabinetry</h4>
+                            <p>Handcrafted storage with soft-close precision and premium wood finishes.</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-gem"></i>
+                        <div class="feature-text">
+                            <h4>Stone Countertops</h4>
+                            <p>Expertly installed Quartz, Granite, and Marble surfaces for timeless durability.</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-lightbulb"></i>
+                        <div class="feature-text">
+                            <h4>Smart Layouts</h4>
+                            <p>Optimizing the workflow for a seamless, ergonomic cooking experience.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="kitchen-gallery">
+        <div class="container">
+            <div class="gallery-header">
+                <span class="sub-badge">Portfolio</span>
+                <h2 class="section-title">Kitchen <span>Showcase</span></h2>
+                <p>Browse our recent kitchen transformations in Columbia, Ellicott City, and Randallstown.</p>
+            </div>
+
+            <div class="gallery-grid">
+               
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="https://static.wixstatic.com/media/17a7a0_86cc4db35cc8425c80cd415cc9f9467c~mv2.jpg" alt="Modern Gourmet Kitchen">
+                    <div class="gallery-overlay">
+                        <span>View Project</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="https://static.wixstatic.com/media/17a7a0_065752e5f1dd4ee2b3f6603f5be96b13~mv2.jpg" alt="Custom Shaker Kitchen">
+                    <div class="gallery-overlay">
+                        <span>View Project</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="https://static.wixstatic.com/media/17a7a0_53d9e58c4fa4418383a54c2df3c85ff4~mv2.jpg" alt="Contemporary Kitchen Island">
+                    <div class="gallery-overlay">
+                        <span>View Project</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="https://static.wixstatic.com/media/17a7a0_bbc90a9504364de291a38f58207c68e8~mv2.jpg" alt="Open Concept Kitchen">
+                    <div class="gallery-overlay">
+                        <span>View Project</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="https://static.wixstatic.com/media/17a7a0_85fda4491e634bb99467f644c97cbfde~mv2.jpg" alt="Luxury Backsplash Detail">
+                    <div class="gallery-overlay">
+                        <span>View Project</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="https://static.wixstatic.com/media/17a7a0_7dadd5951b3c4d9ea79ba5437391bbff~mv2.jpg" alt="High-End Appliances Integration">
+                    <div class="gallery-overlay">
+                        <span>View Project</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="https://static.wixstatic.com/media/17a7a0_70a1ce17463e47f0b59bdc9d2d80060a~mv2.jpg" alt="Modern Kitchen Lighting">
+                    <div class="gallery-overlay">
+                        <span>View Project</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="https://static.wixstatic.com/media/17a7a0_08598845e35e459cbaf12a0f35e7cd78~mv2.jpg" alt="Quartz Countertop Finish">
+                    <div class="gallery-overlay">
+                        <span>View Project</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="https://static.wixstatic.com/media/17a7a0_472803e6921842bf920ccb0c06e35078~mv2.jpg" alt="Chef's Kitchen Layout">
+                    <div class="gallery-overlay">
+                        <span>View Project</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="https://static.wixstatic.com/media/17a7a0_3ad2215e1d4843d98c19f4f1b4c410d6~mv2.jpg" alt="Maryland Kitchen Remodel">
+                    <div class="gallery-overlay">
+                        <span>View Project</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="https://static.wixstatic.com/media/17a7a0_41bd270a890d4507b43f52a4d413ac92~mv2.jpg" alt="Ellicott City Kitchen Upgrade">
+                    <div class="gallery-overlay">
+                        <span>View Project</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="https://static.wixstatic.com/media/17a7a0_8c5188d2ebc74beba6d60a037c292f43~mv2.jpg" alt="Columbia MD Kitchen Design">
+                    <div class="gallery-overlay">
+                        <span>View Project</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+</main>
+
+<div id="galleryModal" class="gallery-modal">
+    <span class="close-modal">&times;</span>
+    <img class="modal-content" id="img01" alt="Expanded Portfolio Preview">
+    <div id="caption"></div>
+</div>
+
+<!-- FOOTER -->
+<footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="https://static.wixstatic.com/media/17a7a0_581602c1b08f42b9bacecb5becc1af44~mv2.png" alt="StyleMark Properties LLC" class="footer-logo">
+                <p class="brand-desc">
+                    For over 19 years, StyleMark Properties LLC has delivered high-quality construction, remodeling, and renovation services with unmatched craftsmanship.
+                </p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/Stylemarkllc" class="social-icon" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://wa.me/14103294776" class="social-icon" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://www.stylemarkllc.com" class="social-icon" aria-label="Website"><i class="fas fa-globe"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-nav">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="https://www.stylemarkllc.com">Home</a></li>
+                    <li><a href="https://www.stylemarkllc.com/about">About Us</a></li>
+                    <li><a href="https://www.stylemarkllc.com/area-we-serve">Areas We Serve</a></li>
+                    <li><a href="https://www.stylemarkllc.com/contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-nav">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="https://www.stylemarkllc.com/bathroom-remodeling">Bathroom Remodeling</a></li>
+                    <li><a href="https://www.stylemarkllc.com/kitchen-remodeling">Kitchen Remodeling</a></li>
+                    <li><a href="https://www.stylemarkllc.com/roofing">Roofing</a></li>
+                    <li><a href="https://www.stylemarkllc.com/deck-construction">Deck Construction</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <div class="contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <a href="tel:4103294776">410-329-4776</a>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <a href="mailto:stylemarkpropertiesllc@gmail.com">stylemarkpropertiesllc@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Randallstown, Maryland</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container bottom-flex">
+                <div class="copyright">
+                    &copy; 2026 <strong>StyleMark Properties LLC</strong>. All Rights Reserved.
+                </div>
+                <div class="designer">
+                    Developed by <a href="https://quantumcoresoftware.com/" class="qc-link" target="_blank">Quantum Core Software</a>
+                </div>
+            </div>
+        </div>
+</footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.querySelector('.mobile-menu-toggle');
+            const navMenu = document.querySelector('.nav-menu');
+            
+            // Toggle Main Mobile Nav Panel
+            if (menuToggle && navMenu) {
+                menuToggle.addEventListener('click', function() {
+                    navMenu.classList.toggle('active');
+                    const icon = menuToggle.querySelector('i');
+                    if (navMenu.classList.contains('active')) {
+                        icon.classList.replace('fa-bars', 'fa-times');
+                    } else {
+                        icon.classList.replace('fa-times', 'fa-bars');
+                    }
+                });
+            }
+
+            // Handle Nested Dropdown logic for Mobile Viewports safely
+            document.querySelectorAll('.dropdown > a').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    if (window.innerWidth <= 768) {
+                        e.preventDefault();
+                        this.parentElement.classList.toggle('open');
+                    }
+                });
+            });
+        });
+</script>
+<script>
+    function openLightbox(element) {
+        const modal = document.getElementById("galleryModal");
+        const modalImg = document.getElementById("img01");
+        const captionText = document.getElementById("caption");
+        const clickedImg = element.getElementsByTagName('img')[0];
+
+        modal.style.display = "flex";
+        modalImg.src = clickedImg.src;
+        captionText.innerHTML = clickedImg.alt;
+    }
+
+    document.querySelector(".close-modal").onclick = function() {
+        document.getElementById("galleryModal").style.display = "none";
+    }
+
+    window.onclick = function(event) {
+        const modal = document.getElementById("galleryModal");
+        if (event.target == modal) {
+            modal.style.display = "none";
+        }
+    }
+</script>
+</body>
+</html>
